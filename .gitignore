@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+/client/node_modules
+/server/node_modules
+dist/
+build/
+target/
+.mvn/
+
+# Environment Variables (Protect your keys!)
+.env
+.DS_Store
+.idea/
+.vscode/
